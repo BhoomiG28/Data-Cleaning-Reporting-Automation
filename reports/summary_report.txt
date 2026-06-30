@@ -1,0 +1,49 @@
+
+DATA CLEANING REPORT
+====================
+
+Total Records : 8807
+
+Total Columns : 12
+
+Missing Values:
+
+show_id          0
+type             0
+title            0
+director         0
+cast             0
+country          0
+date_added      10
+release_year     0
+rating           0
+duration         3
+listed_in        0
+description      0
+dtype: int64
+
+Movies:
+6131
+
+TV Shows:
+2676
+
+Top 5 Countries:
+
+country
+United States     2818
+India              972
+Unknown            831
+United Kingdom     419
+Japan              245
+Name: count, dtype: int64
+
+Top 5 Ratings:
+
+rating
+TV-MA    3207
+TV-14    2160
+TV-PG     863
+R         799
+PG-13     490
+Name: count, dtype: int64
